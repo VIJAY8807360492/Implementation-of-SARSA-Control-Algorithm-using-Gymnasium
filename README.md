@@ -20,7 +20,7 @@ Implement the SARSA (State-Action-Reward-State-Action) control algorithm in the 
 - Matplotlib
 - Gymnasium
 
----
+--- 
 
 ## Environment Description
 
